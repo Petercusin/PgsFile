@@ -22,6 +22,7 @@ Sentence: "Moreover, there is yet to be established a common consensus being use
 Domain: Heart failure
 Output: []
 
+<<<USER>>>
 Now, please extract the terms from the following sentence:
 
 Sentence: "{sentence}"

@@ -20,6 +20,7 @@ Output format:
 Return the result as a Python string, with no extra explanation:
 "My Revised Title"
 
+<<<USER>>>
 Now convert this title:
 Target title: {your_title}
 

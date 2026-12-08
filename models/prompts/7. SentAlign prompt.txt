@@ -28,6 +28,7 @@ src: "风起了。天色渐暗。"
 tgt: "The wind picked up as the sky darkened."
 output: [["风起了。", "天色渐暗。"], ["The wind picked up as the sky darkened."]]
 
+<<<USER>>>
 Task:
 Using the priority rules above, align the following src and tgt sentences accurately:
 Source Text: {src}

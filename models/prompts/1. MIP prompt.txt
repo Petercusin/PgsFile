@@ -29,6 +29,6 @@ Example Output:
 "metaphorical_term": "battle",
 "explanation": '"Battle" literally means armed conflict, but here frames inflation as an enemy.'
 
-
+<<<USER>>>
 Text to Analyze:
 [Insert your discourse here]

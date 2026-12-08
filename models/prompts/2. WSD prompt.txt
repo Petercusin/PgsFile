@@ -60,6 +60,7 @@ You will be given a list of sentences. Your task is to categorize each sentence 
 5. The "Meanings Count" should reflect the number of unique meanings found in the "Details" section.
 6. The output JSON should follow the same format as the example output provided.
 
+<<<USER>>>
 **Real Input:**
 1. Target Word: [Insert Target Word Here]
 2. Sentences: [Insert List of Sentences Here]
